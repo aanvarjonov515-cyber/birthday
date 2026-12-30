@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b24">
+<title>Tug‘ilgan kuning muborak!</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grid" aria-hidden="true"></div>
+<canvas id="qor" aria-hidden="true"></canvas>
+<button id="musiqaBtn" class="music-btn" aria-label="Musiqani yoqish">♫ <span>Musiqani yoqish</span></button>
+<audio id="audio" src="musiqa/feybiollashe%20-%20Enya%20%20%20Caribbean%20Blue.mp3" loop preload="auto" autoplay></audio>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow"><span class="live-dot"></span> BUGUN SENING KUNING</div>
+    <h1 class="split">Tug‘ilgan kuning<br> mubora bolsn!<br><span class="gradient-text">muborak!</span></h1>
+    <div class="cake-3d" aria-hidden="true"><div class="cake-top">✦</div><div class="cake-layer layer-one"></div><div class="cake-layer layer-two"></div><div class="cake-layer layer-three"></div><div class="candle"><i></i></div><span class="cake-spark s1">✧</span><span class="cake-spark s2">✦</span></div>
+    <p class="hero-copy">Bugun olam yanada chiroyli — chunki unda sen bor!<br>Yangi yoshing baxt, mehr va unutilmas lahzalarga to‘lsin.</p>
+    <a href="#tilaklar" class="btn">Tilaklarni ko‘r <span>↓</span></a>
+    <div class="scroll-hint">PASTGA TUSHING <span>⌄</span></div>
+  </section>
+
+  <section id="tilaklar" class="wishes-section">
+    <div class="section-kicker">YURAKDAN CHIQQAN SO‘ZLAR</div>
+    <h2 class="split">Senga tilaklarim</h2>
+    <div class="wish-grid">
+      <article class="tilak"><span class="wish-icon">✧</span><h3>Baxt</h3><p>Har tonging umid bilan, har kuning quvonch bilan boshlansin. Ko‘nglingdagi eng go‘zal orzular birin-ketin ro‘yobga chiqsin.</p></article>
+      <article class="tilak"><span class="wish-icon">♡</span><h3>Mehr</h3><p>Atrofing doim seni qadrlaydigan insonlarga to‘lsin. Yaqinlaring mehri va samimiy kulgular qalbingni isitib tursin.</p></article>
+      <article class="tilak"><span class="wish-icon">✦</span><h3>Omad</h3><p>Yangi yoshing yangi imkoniyatlar, katta yutuqlar va unutilmas sarguzashtlar olib kelsin. Har qadaming omadli bo‘lsin!</p></article>
+    </div>
+  </section>
+
+  <section class="message-section">
+    <div class="message-card"><div class="quote-mark">“</div><div class="section-kicker">BUGUN VA HAR DOIM</div><h2>Opajonim, tug‘ilgan kuningiz bilan! Alloh umringizga baraka bersin, doimo sog‘-omon va baxtli bo‘ling. Yuzingizdan tabassum hech qachon arimasin, barcha ezgu niyatlaringizga yetishing!</h2><p>Yuzingdan tabassum, qalbingdan ishonch arimasin. O‘zing istagan hayot sari dadil yur — eng chiroyli kunlaring hali oldinda!</p><div class="signature">Mehr bilan, do‘stingdan <span>♥</span></div></div>
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+  </section>
+
+  <section id="sovga" class="gift-section">
+    <div class="section-kicker">SEN UCHUN MAXSUS</div><h2>Sovg‘angni och!</h2>
+    <p class="gift-caption">Qutini bos — ichida senga yana bir tilak bor ✨</p>
+    <button id="quti" aria-label="Sovg‘ani ochish"><span class="qopqoq"></span><span class="tana"></span><span class="quti-lenta"></span><span class="quti-bow">🎀</span></button>
+    <p id="ishora">Ochish uchun sovg‘ani bosing Odna opa</p>
+    <div id="tabrik" aria-live="polite"><div class="wish-star">✦</div><h3></h3><button id="yana" class="btn">Yana bir tilak <span>↻</span></button></div>
+  </section>
+</main>
+<footer>BUGUN SENING KUNING <span>♥</span> DOIM SHUNDAY PORLAB YUR</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
